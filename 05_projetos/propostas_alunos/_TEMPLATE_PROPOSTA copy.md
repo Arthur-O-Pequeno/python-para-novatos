@@ -1,28 +1,29 @@
 # Título do Projeto
 
-* **Autor(a):** Seu Nome Completo
-* **GitHub:** [@seu-usuario](https://github.com/seu-usuario)
-* **Data de Entrega Prevista:** DD/MM/AAAA
+
+* **Autor(a):** Arthur Porto Pequeno
+* **GitHub:** [@Arthur-O-Pequeno](https://github.com/Arthur-O-Pequeno)
+* **Data de Entrega Prevista:** 11/02/2027
 
 ---
 
 ## 1. A Ideia
-Descreva em um parágrafo curto qual problema do mundo real o seu sistema resolve e quem é o público-alvo.
+Estoque de farmácia que ajude o profissional a encontrar o rémedio, caso não encontre, ele dá uma sugestão de medicamento com propriedades semelhantes.
 
 ## 2. Stack e Tecnologias
 Liste a versão do Python e os recursos que pretende utilizar:
-* **Linguagem:** Python 3.x
-* **Módulos da Biblioteca Padrão:** (ex: `os`, `json`, `csv`, `datetime`, `random`)
-* **Bibliotecas Externas (se houver):** (ex: `requests`, `rich` — deixe "Nenhuma" se usar apenas Python puro)
-* **Armazenamento de Dados:** (ex: Arquivos `.txt`, `.csv`, `.json` ou apenas em memória)
+* **Linguagem:** Python 3.15
+* **Módulos da Biblioteca Padrão:** `json`
+* **Bibliotecas Externas (se houver):** Nenhuma ()
+* **Armazenamento de Dados:** `.json` 
 
 ## 3. Funcionalidades (Features)
 Marque o que fará parte da entrega mínima (MVP) e o que será bônus:
 
 **Essenciais (MVP):**
-- [ ] Funcionalidade 1 (ex: Cadastrar registro)
-- [ ] Funcionalidade 2 (ex: Listar e filtrar registros)
-- [ ] Funcionalidade 3 (ex: Salvar dados em arquivo)
+- [X] Funcionalidade 1 (ex: Cadastrar registro)
+- [X] Funcionalidade 2 (ex: Listar e filtrar registros)
+- [X] Funcionalidade 3 (ex: Salvar dados em arquivo)
 
 **Extras (Desejável):**
 - [ ] Funcionalidade bônus (ex: Exportar relatório formatado)
